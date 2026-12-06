@@ -1,10 +1,42 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GuessTheStory</title>
-<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;line-height:1.6;background:#16123a;color:#eee}a{color:#ffd400}img{border-radius:50%}</style></head>
-<body><img src="avatar.png" width="120" height="120" alt="GuessTheStory logo">
-<h1>GuessTheStory</h1>
-<p>Every day a classic, public-domain story retold in a short animated video, with hidden clues on signs and in the voices. Can you guess the story? The answer comes in the next day's video.</p>
-<p>Watch on YouTube: <a href="https://www.youtube.com/@GuessTheStoryDaily">@GuessTheStoryDaily</a></p>
-<p><a href="privacy.html">Privacy policy</a></p>
-</body></html>
+<title>GuessTheStory · a classic-story riddle every day</title>
+<meta name="description" content="Every day a classic, public-domain story retold in a short animated video with hidden clues. Guess the story; the answer comes the next day.">
+<meta property="og:title" content="GuessTheStory"><meta property="og:image" content="banner.jpg">
+<link rel="icon" href="avatar.png"><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#eee;
+background:radial-gradient(ellipse at top,#3a1d7a 0%,#16123a 55%,#0c0a22 100%) fixed;line-height:1.55}
+a{color:#ffd440}header img.banner{display:block;width:100%;max-height:340px;object-fit:cover}
+main{max-width:980px;margin:0 auto;padding:24px 20px 60px}
+.intro{display:flex;gap:20px;align-items:center;margin:8px 0 28px}.intro img{border-radius:50%;width:96px;height:96px;
+box-shadow:0 0 30px #a070ff88}.intro h1{margin:0;font-size:2rem}.intro p{margin:4px 0 0;color:#cfc8ee}
+.btn{display:inline-block;background:#ffd440;color:#1b1040;font-weight:700;padding:10px 18px;border-radius:999px;
+text-decoration:none;margin-top:10px}.btn:hover{background:#ffe27a}
+.today{display:grid;min-width:0;grid-template-columns:minmax(220px,320px) 1fr;gap:28px;background:#ffffff0d;border:1px solid #ffffff1f;
+border-radius:22px;padding:22px;margin-bottom:36px}.today h2{margin:0 0 6px;color:#ffd440;font-size:1rem;
+letter-spacing:.12em;text-transform:uppercase}.today h3{margin:0 0 10px;font-size:1.5rem}
+.frame{position:relative;width:100%;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hint{background:#ffd44014;border-left:4px solid #ffd440;padding:10px 14px;border-radius:8px;margin:14px 0}
+h2.arch{font-size:1.3rem;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+.card{background:#ffffff0d;border:1px solid #ffffff1a;border-radius:16px;overflow:hidden;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}.card a.thumb{display:block;aspect-ratio:9/12;background-size:cover;
+background-position:center}.card .body{padding:10px 12px 14px}.card .day{color:#ffd440;font-size:.8rem;font-weight:700;
+letter-spacing:.08em}.card .t{font-size:.92rem;margin:4px 0 8px}details summary{cursor:pointer;color:#ffd440;font-size:.88rem}
+details p{margin:6px 0 0;font-weight:700}details small{display:block;font-weight:400;color:#bdb6e0}
+footer{text-align:center;color:#9a93c4;font-size:.85rem;padding:20px}
+@media(max-width:640px){.today{grid-template-columns:1fr}.intro{flex-direction:column;text-align:center}}
+</style></head>
+<body><header><img class="banner" src="banner.jpg" alt="Guess the Story"></header><main>
+<div class="intro"><img src="avatar.png" alt="GuessTheStory logo"><div><h1>GuessTheStory</h1>
+<p>Every day a classic, public-domain story retold in a short animated video, with hidden clues on signs and in the voices.
+Can you guess the story? The answer comes in the next day's video.</p>
+<a class="btn" href="https://www.youtube.com/@GuessTheStoryDaily">▶ Watch on YouTube</a></div></div>
+<section class="today"><div class="frame"><iframe src="https://www.youtube.com/embed/8270ZUb8Ot0"
+ title="This grumpy town got 4 VERY strange night visitors… which story is it?" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<div><h2>Today · Day 1 · 2026-12-06</h2><h3>This grumpy town got 4 VERY strange night visitors… which story is it?</h3>
+<p>Watch the short, look for the clues on the signs and listen to the narrator's accent. How many characters are there?</p>
+<div class="hint">🔒 The answer is revealed in tomorrow's video, and here tomorrow.</div>
+<a class="btn" href="https://youtube.com/shorts/8270ZUb8Ot0">Comment your guess on YouTube</a></div></section><p style="color:#bdb6e0">Past riddles and their answers will appear here, one per day.</p>
+</main><footer>New short every day at 17:00 (Tallinn time) · Visuals and voices are made with AI ·
+<a href="privacy.html">Privacy policy</a></footer></body></html>
